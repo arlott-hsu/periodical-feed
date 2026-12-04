@@ -1,0 +1,24 @@
+[upstream]
+repository = "hehonghui/awesome-english-ebooks"
+ref = "master"
+
+[feed]
+title = "English Periodicals"
+issues_per_publication = 8
+
+[publications."01_economist"]
+title = "The Economist"
+issue_prefix = "te_"
+enabled = true
+
+[publications."02_new_yorker"]
+title = "The New Yorker"
+enabled = true
+
+[publications."04_atlantic"]
+title = "The Atlantic"
+enabled = true
+
+[publications."05_wired"]
+title = "Wired"
+enabled = true
